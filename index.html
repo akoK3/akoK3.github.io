@@ -56,6 +56,9 @@ h2{font-size:clamp(36px,5.5vw,64px);line-height:1.05;letter-spacing:-.03em;font-
 .tile{background:var(--panel);border-radius:28px;padding:clamp(28px,4vw,44px)}
 .tile h3{font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;line-height:1.1;margin:0 0 6px;font-weight:700}
 .tile .tag{font-size:14px;color:var(--mute);margin:0 0 18px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 0}
+.shots img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;display:block}
+.shotcap{font-size:13px;color:var(--mute);margin:10px 0 0}
 .tile ul{margin:0;padding:0;list-style:none}
 .tile li{padding:12px 0;border-top:1px solid #d2d2d7;font-size:16px;line-height:1.45}
 .tile li:first-child{border-top:0;padding-top:0}
@@ -129,7 +132,9 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;bor
       <p class="big grad">+9.1 pts</p><p class="tag">priority accuracy after fine-tuning Qwen3-8B (44.2% → 53.3%, p = 0.027)</p><ul>
       <li>FastAPI and PostgreSQL backend with leased job queues, retries and safety escalation; 9 of 24 migrations, 300+ tests.</li>
       <li>Local DeepSeek-R1 8B classifier via Ollama with strict validation and human-review fallback.</li>
-      <li>QLoRA fine-tune evaluated on 120 synthetic cases, urgent recall unchanged.</li></ul></div>
+      <li>QLoRA fine-tune evaluated on 120 synthetic cases, urgent recall unchanged.</li></ul>
+      <div class="shots"><img src="assets/campusfix/leaking-washer.jpg" alt="Washer leaking onto the floor" loading="lazy"><img src="assets/campusfix/accessible-door-button.jpg" alt="Damaged accessible door push button" loading="lazy"><img src="assets/campusfix/cracked-hallway-tile.jpg" alt="Cracked and lifted hallway tile" loading="lazy"></div>
+      <p class="shotcap">Example reports: real campus photos. <a href="https://github.com/akoK3/CRUD-campus-fix">Repository</a></p></div>
     <div class="tile wide r"><h3>MarketRegimeAI</h3><p class="tag"><a href="https://github.com/akoK3/MarketRegimeAI">GitHub</a> · Python, scikit-learn, XGBoost</p>
       <p style="margin:0">A supervised pipeline for SPY regime classification: 25+ engineered features and four model families, including Random Forest and XGBoost, with walk-forward validation.</p></div>
   </div>
